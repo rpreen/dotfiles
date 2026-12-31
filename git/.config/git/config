@@ -1,7 +1,7 @@
 [user]
     name = Richard Preen
     email = rpreen@gmail.com
-    signingKey = ~/.ssh/id_ed25519.pub
+    signingKey = ~/.ssh/id_ecdsa.pub
 
 [core]
     editor = nvim
